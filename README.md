@@ -1,2 +1,2 @@
 # Mem_Scheduling
-Open source memory aware schedulers for FPGA operating systems
+Memory aware schedulers for FPGA operating systems
